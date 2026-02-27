@@ -1,0 +1,129 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f4f6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.receipt {
+    background: #fff;
+    max-width: 450px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+    color: #333;
+}
+
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 180px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #007dff;
+    margin: 0;
+}
+
+
+.subscriber-info p {
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+
+.billing-info {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.billing-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.billing-row .label {
+    font-weight: 500;
+    color: #555;
+}
+
+.billing-row .value {
+    font-weight: 600;
+    color: #007dff;
+}
+
+.overdue {
+    color: #dc3545;
+}
+
+
+.message {
+    font-size: 14px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #007dff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    margin-bottom: 15px;
+}
+
+button:hover {
+    background: #005ec4;
+}
+
+
+.contact-box {
+    font-size: 13px;
+    background: #f3f6fa;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.contact-box a {
+    color: #007dff;
+    text-decoration: none;
+}
+
+.contact-box a:hover {
+    text-decoration: underline;
+}
+
+
+.footer {
+    font-size: 12px;
+    color: #777;
+    text-align: center;
+}
+
+
+@media print {
+    button { display: none; }
+    body { background: #fff; padding: 0; }
+    .receipt { box-shadow: none; }
+}

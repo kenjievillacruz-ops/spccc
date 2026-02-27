@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Reminder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="receipt">
+
+    <div class="header">
+        <img src="logo.png" class="logo" alt="Company Logo">
+        <h1>Payment Reminder</h1>
+    </div>
+
+    <div class="subscriber-info">
+        <p><strong>Subscriber Name:</strong> <span id="subscriberName">--</span></p>
+        <p><strong>Account Number:</strong> <span id="accountNumber">--</span></p>
+    </div>
+
+    <div class="billing-info">
+        <div class="billing-row">
+            <span class="label">Amount Due:</span>
+            <span class="value" id="amountDue">₱0.00</span>
+        </div>
+        <div class="billing-row">
+            <span class="label">Due Date:</span>
+            <span class="value" id="dueDate">--/--/----</span>
+        </div>
+    </div>
+
+    <hr>
+
+    <p class="message">
+        Please settle your internet subscription to continue uninterrupted service.
+    </p>
+
+    <button onclick="payWithGCash()">Pay Now via GCash</button>
+
+    <div class="contact-box">
+        <p><strong>Send to:</strong> 0956-552-7008 (Melody D.)</p>
+        <p>Or call/text: 0917-556-5219 | 0918-926-0945<br>8:00 AM – 5:00 PM</p>
+        <p>
+            <a href="https://www.facebook.com/spccabletv" target="_blank">
+                Message us on Facebook
+            </a>
+        </p>
+    </div>
+
+    <p class="footer">
+        Thank you for choosing our service.
+    </p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
